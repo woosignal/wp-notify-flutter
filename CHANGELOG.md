@@ -1,3 +1,7 @@
+## [2.0.6] - 2027-01-01
+
+* Updated the license year to 2027
+
 ## [2.0.5] - 2025-12-13
 
 * Dependency updates

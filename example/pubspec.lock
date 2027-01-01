@@ -792,7 +792,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "2.0.6"
+    version: "2.0.7"
   xdg_directories:
     dependency: transitive
     description:

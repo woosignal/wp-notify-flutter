@@ -1,3 +1,7 @@
+## [2.0.7] - 2027-01-01
+
+* Updated the copyright holder from WooSignal Ltd to Mettic Ltd
+
 ## [2.0.6] - 2027-01-01
 
 * Updated the license year to 2027

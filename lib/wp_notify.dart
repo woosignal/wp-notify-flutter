@@ -1,4 +1,4 @@
-// Copyright (c) 2025, WooSignal Ltd.
+// Copyright (c) 2027, Mettic Ltd.
 // All rights reserved.
 //
 // Redistribution and use in source and binary forms are permitted
@@ -21,7 +21,7 @@ export '/models/responses/wp_update_token_response.dart';
 export '/networking/wp_notify_api_service.dart';
 
 /// MediaPro version
-const String _wpNotify = '2.0.6';
+const String _wpNotify = '2.0.7';
 
 /// The [WPNotifyAPI] class is used to configure the WPNotify package.
 class WPNotifyAPI {
